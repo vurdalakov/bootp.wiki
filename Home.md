@@ -1,1 +1,1 @@
-Welcome to the bootp wiki!
+Wiki page list is on the right.
