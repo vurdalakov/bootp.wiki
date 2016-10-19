@@ -1,0 +1,53 @@
+### Specifications
+
+* [Preboot Execution Environment (PXE) Specification](http://www.intel.com/design/archives/wfm/downloads/pxespec.htm) Version 2.1. September 20, 1999.
+
+* [RFC 951. Bootstrap Protocol (BOOTP)](http://www.ietf.org/rfc/rfc951.txt)
+* [RFC 1497. BOOTP Vendor Information Extensions](http://www.ietf.org/rfc/rfc1497.txt) (Obsoletes: 1395, 1084, 1048)
+* [RFC 1534. Interoperation Between DHCP and BOOTP](https://www.ietf.org/rfc/rfc1534.txt)
+* [RFC 1542. Clarifications and Extensions for the Bootstrap Protocol](https://www.ietf.org/rfc/rfc1542.txt) (Obsoletes: 1532)
+* [RFC 2131. Dynamic Host Configuration Protocol](https://www.ietf.org/rfc/rfc2131.txt) (Obsoletes: 1541)
+* [RFC 2132. DHCP Options and BOOTP Vendor Extensions](https://www.ietf.org/rfc/rfc2132.txt) (Obsoletes: 1533)
+
+* [RFC 1350. TFTP Revision 2](https://www.ietf.org/rfc/rfc1350.txt) (Obsoletes: 783)
+* [RFC 2347. TFTP Option Extension](https://www.ietf.org/rfc/rfc2347.txt) (Obsoletes: 1782)
+* [RFC 2348. TFTP Blocksize Option](https://www.ietf.org/rfc/rfc2348.txt) (Obsoletes: 1783)
+* [RFC 2349. TFTP Timeout Interval and Transfer Size Options](https://www.ietf.org/rfc/rfc2349.txt) (Obsoletes: 1784)
+* [RFC 2090. TFTP Multicast Option](https://www.ietf.org/rfc/rfc2090.txt)
+* [RFC 7440. TFTP Windowsize Option](https://www.ietf.org/rfc/rfc7440.txt)
+
+### Open source projects
+
+* [gPXE](http://etherboot.org/)
+
+The gPXE project (formerly known as Etherboot) provides an open-source PXE stack that works with a number of cards, and which can be loaded from a CD-ROM, USB key, or floppy if desired.
+
+* [PXE chainloading](http://www.etherboot.org/wiki/pxechaining)
+
+Some cards has a PXE stack which works just barely well enough to load a single file, but doesn’t handle the more advanced items required by PXELINUX. If so, it is possible to use the built-in PXE stack to load gPXE, which can then load PXELINUX.
+
+* [iPXE](http://ipxe.org/start) is the open source network boot firmware.
+
+It provides a full PXE implementation enhanced with additional features. 
+
+* [Chainloading iPXE](http://ipxe.org/howto/chainloading)
+
+* [PXELINUX](http://www.syslinux.org/wiki/index.php?title=PXELINUX)
+
+PXELINUX is a Syslinux derivative, for booting from a network server using a network ROM conforming to the Intel PXE (Pre-Execution Environment) specification.
+
+* [Syslinux download](http://www.syslinux.org/wiki/index.php?title=Download)
+
+The Syslinux download includes PXELINUX, ISOLINUX and MEMDISK as well.
+
+#### PXE Servers
+
+* [Tftp.Net](https://tftp4net.codeplex.com/) is a project that implements the TFTP (Trivial File Transfer) protocol (client/server) in an easy-to-use **C#/.NET** library. 
+
+* [Tftpd32](http://tftpd32.jounin.net/) is a free, opensource IPv6 ready application which includes DHCP, TFTP, DNS, SNTP and Syslog servers as well as a TFTP client. **C** language.
+
+* [PyPXE](https://github.com/psychomario/pypxe) is a working PXE server (via HTTP, TFTP, DHCP, and/or iPXE) implemented purely in **Python**.
+
+* [proxyDHCPd](https://github.com/gmoro/proxyDHCPd) is a proxy DHCP implementation made in pure **python** and is fully 
+compliant with the PXE specification. As a pure python project, it can run on 
+Windows, Linux and MacOS (or any other platform that supports python)
