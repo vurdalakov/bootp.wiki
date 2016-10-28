@@ -40,6 +40,10 @@ PXELINUX is a Syslinux derivative, for booting from a network server using a net
 
 The Syslinux download includes PXELINUX, ISOLINUX and MEMDISK as well.
 
+* [Clover EFI bootloader](https://sourceforge.net/projects/cloverefiboot/)
+
+Clover is EFI-based bootloader for BIOS-based computers created as a replacement to EDK2/Duet bootloader (tianocore.org).
+
 #### PXE Servers
 
 * [Tftp.Net](https://tftp4net.codeplex.com/) is a project that implements the TFTP (Trivial File Transfer) protocol (client/server) in an easy-to-use **C#/.NET** library. 
