@@ -44,6 +44,10 @@ The Syslinux download includes PXELINUX, ISOLINUX and MEMDISK as well.
 
 Clover is EFI-based bootloader for BIOS-based computers created as a replacement to EDK2/Duet bootloader (tianocore.org).
 
+* [UEFI GPT fdisk](https://sourceforge.net/projects/uefigptfdisk/)
+
+EFI GPT fdisk is a port to UEFI of the famous GPT fdisk partitioning tool. Now since this program runs directly under UEFI shell you don't need to *boot* the system to convert/edit partition tables.
+
 #### PXE Servers
 
 * [Tftp.Net](https://tftp4net.codeplex.com/) is a project that implements the TFTP (Trivial File Transfer) protocol (client/server) in an easy-to-use **C#/.NET** library. 
