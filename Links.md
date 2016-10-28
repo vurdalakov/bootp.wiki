@@ -55,3 +55,9 @@ Windows, Linux and MacOS (or any other platform that supports python)
 #### Drivers
 
 * [efifs](https://github.com/pbatard/efifs) (EFI File System Drivers) is a GPLv3+ implementation of standalone EFI File System drivers, based on the GRUB 2.0 read-only drivers.
+
+### Blogs
+
+* [UEFI](http://uefi.blogspot.com/)
+* [Count Chu](http://countchu.blogspot.fi/search/label/UEFI)
+* [Vincent Zimmer's blog](http://vzimmer.blogspot.fi/search/label/UEFI)
