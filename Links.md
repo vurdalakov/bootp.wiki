@@ -82,6 +82,8 @@ Windows, Linux and MacOS (or any other platform that supports python)
 
 ### Utilities
 
+* [QEMU](http://qemu.org) Installers for Windows - [64-bit](https://qemu.weilnetz.de/w64/) and [32-bit](https://qemu.weilnetz.de/w32/)
+
 * [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) - A tool for writing images to USB sticks or SD/CF cards
 
 This program is designed to write a raw disk image to a removable device or backup a removable device to a raw image file.
