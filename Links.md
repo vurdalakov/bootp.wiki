@@ -75,3 +75,21 @@ Windows, Linux and MacOS (or any other platform that supports python)
 * [UEFI](http://uefi.blogspot.com/)
 * [Count Chu](http://countchu.blogspot.fi/search/label/UEFI)
 * [Vincent Zimmer's blog](http://vzimmer.blogspot.fi/search/label/UEFI)
+
+### Other sources
+
+* [Programming for EFI](http://www.rodsbooks.com/efi-programming/) by Roderick W. Smith.
+
+### Utilities
+
+* [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) - A tool for writing images to USB sticks or SD/CF cards
+
+This program is designed to write a raw disk image to a removable device or backup a removable device to a raw image file.
+
+* [BOOTICE](http://www.usbdev.ru/files/bootice/) by [iPauly](http://www.ipauly.com/)
+
+BOOTICE is a powerful boot-related utility. It's desired to manipulate (install, backup, restore) the MBR and PBR of disks (or disk images), to partition and format disks, to edit disk sectors in hexadecimal, to erase all the data on your disk or logical drive (by filling with customizable characters), to edit Grub4DOS boot menu, and to edit BCD file of Windows NT 6.x.
+
+[Download any version here](http://www.usbdev.ru/files/bootice/)
+
+* [USBDev.ru](http://www.usbdev.ru/) - a lot of USB flash instructions and utilities (in Russian)
