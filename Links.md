@@ -99,3 +99,7 @@ BOOTICE is a powerful boot-related utility. It's desired to manipulate (install,
 [Download any version here](http://www.usbdev.ru/files/bootice/)
 
 * [USBDev.ru](http://www.usbdev.ru/) - a lot of USB flash instructions and utilities (in Russian)
+
+### Hardware
+
+* [Supporting PXE over USB Deployment Scenarios for tablets and ultrabooks](http://plugable.com/2013/10/27/supporting-pxe-over-usb-deployment-scenarios-for-tablets-and-ultrabooks/) - based on ASIX AX88772 (AX8872B) chipset
