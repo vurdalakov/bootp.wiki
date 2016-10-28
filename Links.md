@@ -22,6 +22,8 @@
 
 * [gnu-efi](https://sourceforge.net/projects/gnu-efi/) - Develop EFI applications for ARM-64, ARM-32, x86_64, IA-64 (IPF), and IA-32 (x86) platforms using the GNU toolchain and the EFI development environment.
 
+* [uefi-simple](https://github.com/pbatard/uefi-simple) - A simple UEFI "Hello World!" style application that can be compiled on Windows or Linux, using Visual Studio 2015 (including CodeGen2/Clang support), MinGW or gcc; be compiled for x86_32, x86_64, ARM or AARCH64 targets; be tested on the fly, through a QEMU+OVMF UEFI virtual machine. More instructions [here](http://pete.akeo.ie/2015/01/easily-create-uefi-applications-using.html).
+
 * [EFI-example](https://github.com/tqh/efi-example) - Self-contained minimal example of building an EFI application (under 64 bit Linux atm) without external build dependencies. Plus instructions for running EFI apps in QEMU.
 
 * [gPXE](http://etherboot.org/)
