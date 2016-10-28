@@ -18,6 +18,10 @@
 
 ### Open source projects
 
+* [Tianocore](https://github.com/tianocore) - Intel’s implementation of UEFI. EDK II is a modern, feature-rich, cross-platform firmware development environment for the UEFI and PI specifications.
+
+* [gnu-efi](https://sourceforge.net/projects/gnu-efi/) - Develop EFI applications for ARM-64, ARM-32, x86_64, IA-64 (IPF), and IA-32 (x86) platforms using the GNU toolchain and the EFI development environment.
+
 * [gPXE](http://etherboot.org/)
 
 The gPXE project (formerly known as Etherboot) provides an open-source PXE stack that works with a number of cards, and which can be loaded from a CD-ROM, USB key, or floppy if desired.
