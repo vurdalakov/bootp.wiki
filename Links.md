@@ -22,6 +22,8 @@
 
 * [gnu-efi](https://sourceforge.net/projects/gnu-efi/) - Develop EFI applications for ARM-64, ARM-32, x86_64, IA-64 (IPF), and IA-32 (x86) platforms using the GNU toolchain and the EFI development environment.
 
+* [EFI-example](https://github.com/tqh/efi-example) - Self-contained minimal example of building an EFI application (under 64 bit Linux atm) without external build dependencies. Plus instructions for running EFI apps in QEMU.
+
 * [gPXE](http://etherboot.org/)
 
 The gPXE project (formerly known as Etherboot) provides an open-source PXE stack that works with a number of cards, and which can be loaded from a CD-ROM, USB key, or floppy if desired.
