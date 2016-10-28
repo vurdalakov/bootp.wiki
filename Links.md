@@ -1,5 +1,7 @@
 ### Specifications
 
+* [UEFI Specifications](http://www.uefi.org/specifications) on uefi.org
+
 * [Preboot Execution Environment (PXE) Specification](http://www.intel.com/design/archives/wfm/downloads/pxespec.htm) Version 2.1. September 20, 1999.
 
 * [RFC 951. Bootstrap Protocol (BOOTP)](http://www.ietf.org/rfc/rfc951.txt)
