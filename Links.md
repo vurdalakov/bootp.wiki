@@ -10,6 +10,7 @@
 * [RFC 1542. Clarifications and Extensions for the Bootstrap Protocol](https://www.ietf.org/rfc/rfc1542.txt) (Obsoletes: 1532)
 * [RFC 2131. Dynamic Host Configuration Protocol](https://www.ietf.org/rfc/rfc2131.txt) (Obsoletes: 1541)
 * [RFC 2132. DHCP Options and BOOTP Vendor Extensions](https://www.ietf.org/rfc/rfc2132.txt) (Obsoletes: 1533)
+* [RFC 4578. DHCP PXE Options](https://www.ietf.org/rfc/rfc4578.txt)
 
 * [RFC 1350. TFTP Revision 2](https://www.ietf.org/rfc/rfc1350.txt) (Obsoletes: 783)
 * [RFC 2347. TFTP Option Extension](https://www.ietf.org/rfc/rfc2347.txt) (Obsoletes: 1782)
